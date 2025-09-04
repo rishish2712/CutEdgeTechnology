@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.modern-registration {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  padding: 15px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: #5835f1;
+}
+
+.professional-registration {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  padding: 15px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius: 10px;
+  margin-top: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  color: #18dca8;
+}
+
+.student-registration {
+  width: 100%;
+  max-width: 800px;
+  background: linear-gradient(99deg, #9b06ae, #d74f7a);
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  height: 1100px;
+}
+
+.student-registration h1 {
+  text-align: center;
+  color: white;
+  padding: 15px 0;
+  font-size: 24px;
+}
+
+/* Student Registration Form */
+.student-registration form {
+  background: #f0e6f4f6;
+  border-radius: 0 0 15px 15px;
+  display: flexbox;
+  padding: 10px 30px;
+}
+
+/* Student name */
+.student-info {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.student-name {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+}
+
+.student-name input {
+  height: 30px;
+  padding: 10px;
+}
+
+/* Date of Birth */
+.date-Of-Birth {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 0;
+  font-size: 18px;
+  width: 800px;
+}
+
+.date-Of-Birth-Select Select {
+  width: 230px;
+  height: 30px;
+  margin: 0 20px 0 0;
+  padding: 0 10px;
+}
+
+/* Contact Information */
+.contact {
+  display: flex;
+  gap: 20px;
+  margin: 10px 0;
+  font-size: 18px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info input {
+  height: 30px;
+  width: 360px;
+  padding: 10px;
+}
+
+/* Gender */
+.gender {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+
+.gender-options {
+  display: flex;
+  flex-direction: row;
+}
+
+.gender-options label {
+  margin-right: 20px;
+}
+
+/* Address Section */
+.address {
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.address-info {
+  margin-bottom: 15px;
+}
+
+.address label,
+.city-pin-state-info label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 70px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+  outline: none;
+}
+
+.city-pin-state {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 15px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.city-pin-state-info {
+  flex: 1;
+  min-width: 150px;
+}
+
+.city-pin-state-info input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.country-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+
+.country-info select {
+  width: 740px;
+  height: 30px;
+  padding: 0 10px;
+}
+
+/* Hobbies Section */
+.hobbies {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+
+.hobbies-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 40px;
+  margin-top: 5px;
+}
+
+.hobbies-options div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/*Qualification */
+.qualification {
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+  color: gray;
+}
+
+.qualification .title {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.qualification table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.qualification tr {
+  border: 1px solid #e0dddd;
+}
+
+.qualification th,
+.qualification td {
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.qualification th {
+  background: #f9f9f9;
+  font-weight: bold;
+}
+
+.qualification td:first-child {
+  text-align: center;
+  width: 70px;
+}
+
+.input-qualification {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+}
+
+/*Courses*/
+
+.courses {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+
+.courses div label {
+  margin-bottom: 5px;
+  color: #333;
+  margin: 5px 25px 0 0;
+}
+
+.courses div input {
+  height: 10px;
+  margin: 10px 0 0 0;
+}
+
+/*buttons*/
+
+.reset {
+  background-color: #ffffff;
+  color: rgb(12, 3, 3);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px 20px 0 560px;
+}
+
+.submit {
+  background: linear-gradient(90deg, #a808bd, #dc1e5a);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
